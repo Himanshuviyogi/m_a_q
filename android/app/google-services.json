@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1008802470594",
+    "project_id": "trendonrent-f97c6",
+    "storage_bucket": "trendonrent-f97c6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1008802470594:android:ecb4ae7ed572607542b95b",
+        "android_client_info": {
+          "package_name": "in.com.trendonrent.trendonrent"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1008802470594-ncfgplks84st3dprnsclla0s41iug3bd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFIVi1XJSTtJPBI3iZD72EpXxxFD99OXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1008802470594-ncfgplks84st3dprnsclla0s41iug3bd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
